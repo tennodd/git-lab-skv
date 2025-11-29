@@ -1,2 +1,2 @@
-app_name=GitLabProject
-version=0.1
+app_name=GitLab Project
+version=0.2
