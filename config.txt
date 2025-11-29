@@ -1,0 +1,2 @@
+app_name=GitLabProject
+version=0.1
