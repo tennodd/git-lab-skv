@@ -16,3 +16,7 @@
 git clone <repo-url>
 cd git-lab
 '''
+
+## Ліцензія
+
+MIT License
